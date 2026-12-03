@@ -9,7 +9,7 @@ where to open, and where to grow.
 
 ### 🧰 Tools
 - **Analysis:** Google Sheets, SQL *(learning)*, Python *(learning)*
-- **Spatial:** QGIS, ArcMap, Google Earth Engine
+- **Spatial:** QGIS, ArcMap, AutocadMap, Google Earth Engine
 - **Visualization:** Looker Studio *(learning)*
 
 ### 📂 Projects
