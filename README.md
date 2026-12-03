@@ -13,7 +13,9 @@ where to open, and where to grow.
 - **Visualization:** Looker Studio *(learning)*
 
 ### 📂 Projects
-Coming soon: portfolio projects from my Data Analytics program at RevoU.
+- **[TokoBli Campaign Evaluation & A/B Test](https://github.com/satyajowy-lab/tokobli-campaign-analysis)**: compared three twin-date e-commerce campaigns and tested a new product page (+11.3% transaction value, p < 0.05). *Google Sheets · pivot tables · t-test*
+
+More projects coming from my Data Analytics program at RevoU.
 
 ### 🎯 Interests
 Business analytics · Location intelligence · Geomarketing
